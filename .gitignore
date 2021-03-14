@@ -1,2 +1,4 @@
 *.Rmd
 *.html
+*.R
+test.*
